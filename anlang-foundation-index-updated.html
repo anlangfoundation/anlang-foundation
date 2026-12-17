@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8e5ed">
+<meta name="description" content="Anlang Foundation — Empowering Voices, Creating Impact.">
+<title>ANLANG FOUNDATION | Empowering Voices, Creating Impact</title>
+<style>
+:root{--rose:#d879a2;--pink:#f6dce8;--pale:#fff9fc;--deep:#51283d;--ink:#30242b;--muted:#766873;--line:#eedce5;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.65 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+header{position:sticky;top:0;z-index:10;background:#fffafcf2;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:.2em;color:var(--deep);font-size:19px;line-height:1.15}.brand span{display:block;font-size:10px;letter-spacing:.34em;color:var(--rose);margin-top:5px}.nav-right{display:flex;align-items:center;gap:14px}.links{display:flex;align-items:center;gap:18px;font-size:11px;font-weight:800;letter-spacing:.06em;color:#624b58}.links a:hover{color:var(--rose)}.lang,.menu{border:1px solid #dfb1c4;background:#fff7fa;color:var(--deep);padding:9px 12px;font-size:11px;font-weight:900;cursor:pointer}.menu{display:none;font-size:20px}
+.hero{position:relative;overflow:hidden;min-height:610px;display:flex;align-items:center;background:radial-gradient(circle at 82% 22%,#fff 0 7%,transparent 28%),linear-gradient(130deg,#f9eaf0,#f0c7d9 60%,#e8a9c4)}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #ffffffa6;border-radius:50%;right:-110px;top:65px;box-shadow:0 0 0 36px #ffffff18,0 0 0 80px #ffffff12}.hero-inner{position:relative;z-index:1;width:100%;max-width:1160px;margin:auto;padding:90px 22px}.eyebrow,.kicker{font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:900;color:#98516f}.hero h1{font: bold clamp(50px,8vw,88px)/.98 Georgia,serif;letter-spacing:-.045em;color:var(--deep);max-width:760px;margin:24px 0}.hero h1 em{font-weight:400;color:#b64f80}.hero p{max-width:550px;color:#654b58;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--deep);background:var(--deep);color:#fff;padding:14px 22px;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);opacity:.9}.btn.outline{background:transparent;color:var(--deep)}.btn.pink{background:#f4d1df;border-color:#f4d1df;color:var(--deep)}
+.ticker{background:var(--deep);color:#fff;text-align:center;padding:15px 18px;font-size:10px;letter-spacing:.22em;font-weight:800}
+section{padding:84px 22px}.wrap{max-width:1120px;margin:auto}.head{max-width:680px;margin-bottom:36px}.head h2{font:normal clamp(35px,5vw,55px)/1.1 Georgia,serif;color:var(--deep);margin:12px 0}.head p{color:var(--muted);margin:0}.about{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}.art{min-height:365px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#f8e5ed,#e8b4cb)}.art:before,.art:after{content:"";position:absolute;border:1px solid #ffffffb0;border-radius:50%;width:260px;height:260px}.art:after{width:340px;height:340px}.monogram{position:relative;z-index:1;color:white;font:italic 140px Georgia;text-shadow:0 8px 35px #a74f7590}.copy h3{font:normal 30px Georgia;color:var(--deep);margin:0 0 12px}.copy p{color:var(--muted)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:#fff;border:1px solid var(--line);padding:26px;box-shadow:0 12px 35px #7d36500a}.card .number{font:italic 31px Georgia;color:#d88bad}.card h3{font:normal 24px Georgia;color:var(--deep);margin:12px 0 8px}.card p{font-size:13px;color:var(--muted);margin:0}
+.soft{background:#fbf0f5}.split{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}.formbox{background:#fff;border:1px solid var(--line);padding:30px;box-shadow:0 15px 45px #7d36500b}.formbox h3{font:normal 27px Georgia;color:var(--deep);margin:0 0 6px}.formbox>p{font-size:12px;color:var(--muted);margin:0 0 22px}.field{margin-bottom:15px}.field label{display:block;margin-bottom:6px;color:#765969;font-size:10px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}.field input,.field select,.field textarea{width:100%;border:1px solid #ead7e0;background:#fffdfd;padding:12px 13px;border-radius:2px;color:var(--ink);font-size:13px}.field textarea{min-height:110px;resize:vertical}.notice{padding:12px;background:#fff4f8;border-left:3px solid var(--rose);color:#77566a;font-size:11px;margin-top:15px}.message{display:none;margin-top:14px;padding:12px;background:#f8e9f0;color:#6c3450;font-size:12px}
+.sponsorband{background:linear-gradient(125deg,#f9e7ef,#f1c7d9);padding:38px}.sponsorband h3{font:normal 34px Georgia;color:var(--deep);margin:0 0 8px}.sponsorband p{color:#684e5b;max-width:680px}.vote{background:var(--deep);color:white;padding:38px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center}.vote h3{font:normal 36px Georgia;margin:0 0 8px}.vote p{color:#ead5df;max-width:610px;font-size:13px;margin:0}.status{display:inline-block;border:1px solid #dca8bf;color:#fff0f6;padding:6px 10px;font-size:10px;letter-spacing:.12em;font-weight:900;margin-bottom:12px}
+.amb{background:#fff;border:1px solid var(--line)}.portrait{height:215px;display:grid;place-items:center;background:linear-gradient(145deg,#f7dce8,#e9b3ca);color:white;font:italic 56px Georgia}.amb-info{padding:20px}.amb-info small{color:var(--rose);font-size:9px;font-weight:900;letter-spacing:.16em}.amb-info h3{font:normal 23px Georgia;color:var(--deep);margin:5px 0}.amb-info p{font-size:12px;color:var(--muted);margin:0}
+.faq{border-top:1px solid var(--line)}details{padding:17px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;color:var(--deep);font-weight:800;font-size:14px}details p{color:var(--muted);font-size:13px;margin-bottom:0}
+footer{background:#321b29;color:#f8eaf0;padding:48px 22px 22px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot strong{letter-spacing:.2em}.foot p{font-size:12px;color:#d5bdc8;max-width:390px}.footlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:11px}.copyright{max-width:1120px;margin:28px auto 0;border-top:1px solid #ffffff24;padding-top:17px;font-size:10px;color:#c6aeb9}
+@media(max-width:850px){.links{display:none;position:absolute;top:68px;left:0;right:0;background:#fffafc;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.hero{min-height:570px}.hero-inner{padding:70px 22px}.about,.split{grid-template-columns:1fr;gap:28px}.grid3{grid-template-columns:1fr}.vote{grid-template-columns:1fr}.art{min-height:280px}section{padding:65px 20px}.formbox{padding:23px}.nav{padding:12px 16px}}
+</style>
+</head>
+<body>
+<header><nav class="nav">
+<a class="brand" href="#home">ANLANG<span>FOUNDATION</span></a>
+<div class="links" id="navLinks">
+<a href="#about" data-id="Tentang">ABOUT</a><a href="#programs" data-id="Program">PROGRAMS</a><a href="#media" data-id="Media Partner">MEDIA PARTNER</a><a href="#sponsor" data-id="Sponsor">SPONSORSHIP</a><a href="#vote" data-id="Voting">VOTING</a><a href="#ambassador" data-id="Ambassador">AMBASSADOR</a>
+</div>
+<div class="nav-right"><button class="lang" id="languageButton" type="button">ID / EN</button><button class="menu" id="menuButton" type="button" aria-label="Open menu">☰</button></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div class="eyebrow" data-id="Platform untuk dampak bermakna">A PLATFORM FOR MEANINGFUL IMPACT</div>
+<h1>Empowering Voices.<br><em>Creating Impact.</em></h1>
+<p data-id="Anlang Foundation adalah platform kolaborasi, kreativitas, dan peluang bermakna. Kenali inisiatif kami, terhubung dengan tim, dan jadilah bagian dari perjalanan ini.">Anlang Foundation is a platform for collaboration, creativity, and meaningful opportunities. Discover our initiatives, connect with our team, and be part of the journey.</p>
+<div class="actions"><a class="btn" href="#about" data-id="Kenali Anlang">DISCOVER ANLANG</a><a class="btn outline" href="#media" data-id="Bekerja sama">WORK WITH US</a></div>
+</div></section>
+<div class="ticker">COMMUNITY　•　CREATIVITY　•　COLLABORATION　•　IMPACT</div>
+<section id="about"><div class="wrap about">
+<div class="art"><div class="monogram">A</div></div>
+<div class="copy"><div class="kicker" data-id="Siapa kami">WHO WE ARE</div><h2 class="head" style="font:normal clamp(35px,5vw,52px)/1.1 Georgia;color:var(--deep);margin:12px 0 18px" data-id="Yayasan yang dibangun dari berbagai kemungkinan.">A foundation built around possibility.</h2><h3>Meet Anlang Foundation</h3>
+<p data-id="Anlang Foundation hadir sebagai ruang untuk menghubungkan individu, komunitas, brand, dan industri kreatif melalui program, publikasi, serta kolaborasi yang bermakna.">Anlang Foundation connects individuals, communities, brands, and creative industries through meaningful programs, publications, and collaborations.</p>
+<p data-id="Kami membuka ruang bagi ide, kemitraan, dan inisiatif yang membawa dampak positif.">We create room for ideas, partnerships, and initiatives that contribute to positive impact.</p>
+<a class="btn" href="#media" data-id="Hubungi kami">CONNECT WITH US</a></div>
+</div></section>
+<section class="soft" id="programs"><div class="wrap"><div class="head"><div class="kicker" data-id="Apa yang kami lakukan">WHAT WE DO</div><h2 data-id="Satu platform, banyak peluang.">One platform. Many possibilities.</h2><p data-id="Jelajahi ruang untuk terhubung dan berpartisipasi bersama Anlang Foundation.">Explore ways to connect and participate with Anlang Foundation.</p></div>
+<div class="grid3">
+<article class="card"><div class="number">01</div><h3>Media & Publication</h3><p data-id="Liputan, publikasi, dan dukungan media untuk kegiatan serta inisiatif terpilih.">Coverage, publications, and media support for selected activities and initiatives.</p></article>
+<article class="card"><div class="number">02</div><h3>Partnership & Collaboration</h3><p data-id="Membuka peluang kerja sama dengan komunitas, penyelenggara, kreator, dan organisasi.">Creating opportunities to work with communities, event organizers, creators, and organizations.</p></article>
+<article class="card"><div class="number">03</div><h3>Brand & Sponsorship</h3><p data-id="Menghubungkan brand dengan program dan audiens melalui dukungan yang relevan.">Connecting brands with programs and audiences through relevant partnership opportunities.</p></article>
+</div></div></section>
+<section id="media"><div class="wrap split"><div><div class="kicker" data-id="Mari berkolaborasi">LET'S COLLABORATE</div><div class="head"><h2>Media Partner & Collaboration</h2><p data-id="Punya acara, proyek, atau ide kolaborasi? Sampaikan pengajuan kepada tim Anlang Foundation.">Have an event, project, or collaboration idea? Submit your proposal to Anlang Foundation.</p></div><div class="notice" data-id="Isi formulir ini sebagai rancangan pengajuan. Pengiriman online akan diaktifkan setelah alamat email atau layanan formulir resmi dihubungkan.">This form is a preview. Online submissions will be enabled after an official email or form service is connected.</div></div>
+<div class="formbox" style="padding:12px">
+<div style="padding:12px 12px 4px">
+<h3>Media Partner Application</h3>
+<p>Silakan isi formulir resmi di bawah ini. Jawaban akan masuk ke Google Forms milik pembuat formulir.</p>
+</div>
+<iframe title="ANLANG FOUNDATION Media Partner Application" src="https://docs.google.com/forms/d/e/1FAIpQLSf2pgn0-fJ50W1MswNbSBhR2My78OYA4LJwvI-RMkq5NY8l9A/viewform?embedded=true" width="100%" height="1050" frameborder="0" marginheight="0" marginwidth="0" style="border:0;max-width:100%">Loading…</iframe>
+<p style="padding:12px;font-size:12px"><a href="https://docs.google.com/forms/d/e/1FAIpQLSf2pgn0-fJ50W1MswNbSBhR2My78OYA4LJwvI-RMkq5NY8l9A/viewform" target="_blank" rel="noopener">Buka formulir di tab baru</a></p>
+</div></div></section>
+<section class="soft" id="sponsor"><div class="wrap split"><div><div class="kicker" data-id="Kemitraan brand">BRAND PARTNERSHIP</div><div class="head"><h2>Sponsorship & Brand Partnership</h2><p data-id="Kami menyambut brand dan perusahaan yang ingin menjadi bagian dari program Anlang Foundation. Ceritakan bentuk dukungan dan tujuan kerja sama Anda.">We welcome brands and companies interested in supporting Anlang Foundation programs. Share your proposed support and partnership goals.</p></div><div class="notice" data-id="Pengajuan sponsor belum dikirim ke server. Integrasi formulir akan dilakukan pada tahap backend.">Sponsor inquiries are not sent to a server yet. Form integration is part of the backend stage.</div></div>
+<form class="formbox demo-form"><h3 data-id="Formulir minat sponsorship">Sponsorship inquiry form</h3><p data-id="Kami akan meninjau informasi yang diajukan setelah sistem penerimaan aktif.">We will review submissions once the receiving system is active.</p>
+<div class="field"><label data-id="Nama brand / perusahaan">Brand / Company name</label><input required placeholder="Nama brand atau perusahaan"></div>
+<div class="field"><label data-id="Nama penanggung jawab">Contact person</label><input required placeholder="Nama PIC"></div>
+<div class="field"><label>Email / WhatsApp</label><input required placeholder="Kontak yang dapat dihubungi"></div>
+<div class="field"><label data-id="Bentuk dukungan">Support type</label><select required><option value="" data-id="Pilih bentuk dukungan">Select support type</option><option>Financial Sponsorship</option><option>Product Sponsorship</option><option>Media Support</option><option>In-kind Partnership</option></select></div>
+<div class="field"><label data-id="Pesan / proposal singkat">Message / short proposal</label><textarea required placeholder="Ceritakan penawaran kerja sama Anda"></textarea></div>
+<button class="btn" type="submit" data-id="Kirim minat">SUBMIT INTEREST</button><div class="message" role="status"></div>
+</form></div></section>
+<section id="vote"><div class="wrap"><div class="vote"><div><span class="status" data-id="BELUM ADA KAMPANYE AKTIF">NO ACTIVE CAMPAIGN</span><h3 data-id="Dukung suara pilihanmu.">Make your voice count.</h3><p data-id="Halaman voting resmi Anlang Foundation akan menampilkan kandidat atau program, periode voting, ketentuan, dan hasil ketika kampanye dibuka.">The official Anlang Foundation voting page will display candidates or programs, voting dates, rules, and results when a campaign opens.</p></div><a class="btn pink" href="mailto:hello@anlangfoundation.org?subject=Anlang%20Foundation%20Voting%20Inquiry" onclick="return confirm('This opens your email app. The email address is a placeholder and must be confirmed by the Anlang Foundation team. Continue?')" data-id="Informasi voting">VOTING INFORMATION</a></div><p class="notice" data-id="Catatan: fitur voting dan pembayaran belum aktif. Jangan melakukan pembayaran melalui halaman ini.">Note: voting and payment features are not active. Do not make payments through this page.</p></div></section>
+<section class="soft" id="ambassador"><div class="wrap"><div class="head"><div class="kicker" data-id="Para representatif kami">OUR REPRESENTATIVES</div><h2>Brand Ambassador</h2><p data-id="Kenali para representatif Anlang Foundation yang membawa semangat, nilai, dan pesan kolaborasi kepada publik.">Meet the representatives who share Anlang Foundation's spirit, values, and message of collaboration.</p></div>
+<div class="grid3"><article class="amb"><div class="portrait">A</div><div class="amb-info"><small>ANLANG FOUNDATION</small><h3 data-id="Profil segera hadir">Profile Coming Soon</h3><p data-id="Informasi nama, foto, periode, dan profil Brand Ambassador akan diumumkan di sini.">Names, photos, terms, and Brand Ambassador profiles will be announced here.</p></div></article>
+<article class="amb"><div class="portrait">A</div><div class="amb-info"><small>ANLANG FOUNDATION</small><h3 data-id="Profil segera hadir">Profile Coming Soon</h3><p data-id="Halaman profil dapat dilengkapi dengan pencapaian, aktivitas, dan pesan representatif.">Profiles can include achievements, activities, and ambassador messages.</p></div></article>
+<article class="amb"><div class="portrait">A</div><div class="amb-info"><small>ANLANG FOUNDATION</small><h3 data-id="Profil segera hadir">Profile Coming Soon</h3><p data-id="Tempat untuk memperkenalkan wajah dan cerita para Brand Ambassador.">A space to introduce our Brand Ambassadors and their stories.</p></div></article></div></div></section>
+<section id="faq"><div class="wrap"><div class="head"><div class="kicker">FAQ</div><h2 data-id="Pertanyaan umum">Frequently asked questions</h2></div><div class="faq">
+<details><summary data-id="Bagaimana cara mengajukan media partner?">How do I apply for a media partnership?</summary><p data-id="Isi formulir Media Partner & Collaboration. Fitur penerimaan pengajuan akan aktif setelah backend dihubungkan.">Use the Media Partner & Collaboration form. Submission handling will be enabled after the backend is connected.</p></details>
+<details><summary data-id="Bagaimana cara mengajukan sponsorship?">How can my brand apply for sponsorship?</summary><p data-id="Gunakan formulir Sponsorship & Brand Partnership untuk menyampaikan profil dan bentuk dukungan.">Use the Sponsorship & Brand Partnership form to share your brand profile and proposed support.</p></details>
+<details><summary data-id="Apakah voting sudah dibuka?">Is voting currently open?</summary><p data-id="Belum. Informasi kampanye dan ketentuan akan diumumkan ketika voting resmi dibuka.">Not yet. Campaign details and rules will be announced when official voting opens.</p></details>
+</div></div></section>
+</main>
+<footer><div class="foot"><div><strong>ANLANG FOUNDATION</strong><p data-id="Memberdayakan suara dan menciptakan peluang bermakna melalui komunitas, kreativitas, dan kolaborasi.">Empowering voices and creating meaningful opportunities through community, creativity, and collaboration.</p></div><div class="footlinks"><a href="#about">ABOUT</a><a href="#media">MEDIA PARTNER</a><a href="#sponsor">SPONSORSHIP</a><a href="#vote">VOTING</a><a href="#ambassador">AMBASSADOR</a></div></div><div class="copyright">© <span id="year"></span> ANLANG FOUNDATION. <span data-id="Hak cipta dilindungi.">All rights reserved.</span> <span>— Official Website</span></div></footer>
+<script>
+const translations={
+"Platform untuk dampak bermakna":"A PLATFORM FOR MEANINGFUL IMPACT",
+"Anlang Foundation adalah platform kolaborasi, kreativitas, dan peluang bermakna. Kenali inisiatif kami, terhubung dengan tim, dan jadilah bagian dari perjalanan ini.":"Anlang Foundation is a platform for collaboration, creativity, and meaningful opportunities. Discover our initiatives, connect with our team, and be part of the journey.",
+"Kenali Anlang":"DISCOVER ANLANG","Bekerja sama":"WORK WITH US","Tentang":"ABOUT","Program":"PROGRAMS","Media Partner":"MEDIA PARTNER","Sponsor":"SPONSORSHIP","Voting":"VOTING","Ambassador":"AMBASSADOR",
+"Siapa kami":"WHO WE ARE","Yayasan yang dibangun dari berbagai kemungkinan.":"A foundation built around possibility.",
+"Anlang Foundation hadir sebagai ruang untuk menghubungkan individu, komunitas, brand, dan industri kreatif melalui program, publikasi, serta kolaborasi yang bermakna.":"Anlang Foundation connects individuals, communities, brands, and creative industries through meaningful programs, publications, and collaborations.",
+"Kami membuka ruang bagi ide, kemitraan, dan inisiatif yang membawa dampak positif.":"We create room for ideas, partnerships, and initiatives that contribute to positive impact.",
+"Hubungi kami":"CONNECT WITH US","Apa yang kami lakukan":"WHAT WE DO","Satu platform, banyak peluang.":"One platform. Many possibilities.","Jelajahi ruang untuk terhubung dan berpartisipasi bersama Anlang Foundation.":"Explore ways to connect and participate with Anlang Foundation.",
+"Liputan, publikasi, dan dukungan media untuk kegiatan serta inisiatif terpilih.":"Coverage, publications, and media support for selected activities and initiatives.",
+"Membuka peluang kerja sama dengan komunitas, penyelenggara, kreator, dan organisasi.":"Creating opportunities to work with communities, event organizers, creators, and organizations.",
+"Menghubungkan brand dengan program dan audiens melalui dukungan yang relevan.":"Connecting brands with programs and audiences through relevant partnership opportunities.",
+"Mari berkolaborasi":"LET'S COLLABORATE","Punya acara, proyek, atau ide kolaborasi? Sampaikan pengajuan kepada tim Anlang Foundation.":"Have an event, project, or collaboration idea? Submit your proposal to Anlang Foundation.",
+"Isi formulir ini sebagai rancangan pengajuan. Pengiriman online akan diaktifkan setelah alamat email atau layanan formulir resmi dihubungkan.":"This form is a preview. Online submissions will be enabled after an official email or form service is connected.",
+"Formulir pengajuan kerja sama":"Partnership proposal form","Lengkapi informasi berikut.":"Please complete the information below.",
+"Nama / Organisasi":"Name / Organization","Jenis pengajuan":"Proposal type","Pilih jenis pengajuan":"Select proposal type","Nama kegiatan / proyek":"Event / Project name","Detail pengajuan":"Proposal details","Kirim pengajuan":"SUBMIT PROPOSAL",
+"Kemitraan brand":"BRAND PARTNERSHIP","Kami menyambut brand dan perusahaan yang ingin menjadi bagian dari program Anlang Foundation. Ceritakan bentuk dukungan dan tujuan kerja sama Anda.":"We welcome brands and companies interested in supporting Anlang Foundation programs. Share your proposed support and partnership goals.",
+"Pengajuan sponsor belum dikirim ke server. Integrasi formulir akan dilakukan pada tahap backend.":"Sponsor inquiries are not sent to a server yet. Form integration is part of the backend stage.",
+"Formulir minat sponsorship":"Sponsorship inquiry form","Kami akan meninjau informasi yang diajukan setelah sistem penerimaan aktif.":"We will review submissions once the receiving system is active.",
+"Nama brand / perusahaan":"Brand / Company name","Nama penanggung jawab":"Contact person","Bentuk dukungan":"Support type","Pilih bentuk dukungan":"Select support type","Pesan / proposal singkat":"Message / short proposal","Kirim minat":"SUBMIT INTEREST",
+"BELUM ADA KAMPANYE AKTIF":"NO ACTIVE CAMPAIGN","Dukung suara pilihanmu.":"Make your voice count.",
+"Halaman voting resmi Anlang Foundation akan menampilkan kandidat atau program, periode voting, ketentuan, dan hasil ketika kampanye dibuka.":"The official Anlang Foundation voting page will display candidates or programs, voting dates, rules, and results when a campaign opens.",
+"Informasi voting":"VOTING INFORMATION","Catatan: fitur voting dan pembayaran belum aktif. Jangan melakukan pembayaran melalui halaman ini.":"Note: voting and payment features are not active. Do not make payments through this page.",
+"Para representatif kami":"OUR REPRESENTATIVES","Kenali para representatif Anlang Foundation yang membawa semangat, nilai, dan pesan kolaborasi kepada publik.":"Meet the representatives who share Anlang Foundation's spirit, values, and message of collaboration.",
+"Profil segera hadir":"Profile Coming Soon","Informasi nama, foto, periode, dan profil Brand Ambassador akan diumumkan di sini.":"Names, photos, terms, and Brand Ambassador profiles will be announced here.",
+"Halaman profil dapat dilengkapi dengan pencapaian, aktivitas, dan pesan representatif.":"Profiles can include achievements, activities, and ambassador messages.",
+"Tempat untuk memperkenalkan wajah dan cerita para Brand Ambassador.":"A space to introduce our Brand Ambassadors and their stories.",
+"Pertanyaan umum":"Frequently asked questions","Bagaimana cara mengajukan media partner?":"How do I apply for a media partnership?",
+"Isi formulir Media Partner & Collaboration. Fitur penerimaan pengajuan akan aktif setelah backend dihubungkan.":"Use the Media Partner & Collaboration form. Submission handling will be enabled after the backend is connected.",
+"Bagaimana cara mengajukan sponsorship?":"How can my brand apply for sponsorship?",
+"Gunakan formulir Sponsorship & Brand Partnership untuk menyampaikan profil dan bentuk dukungan.":"Use the Sponsorship & Brand Partnership form to share your brand profile and proposed support.",
+"Apakah voting sudah dibuka?":"Is voting currently open?","Belum. Informasi kampanye dan ketentuan akan diumumkan ketika voting resmi dibuka.":"Not yet. Campaign details and rules will be announced when official voting opens.",
+"Memberdayakan suara dan menciptakan peluang bermakna melalui komunitas, kreativitas, dan kolaborasi.":"Empowering voices and creating meaningful opportunities through community, creativity, and collaboration.",
+"Hak cipta dilindungi.":"All rights reserved."
+};
+let lang='en';
+const originals=new Map();
+document.querySelectorAll('[data-id]').forEach(el=>originals.set(el,el.textContent));
+function setLang(next){
+ lang=next;document.documentElement.lang=lang;
+ document.querySelectorAll('[data-id]').forEach(el=>{
+  const original=originals.get(el);
+  el.textContent=lang==='id'?el.getAttribute('data-id'):original;
+ });
+ document.getElementById('languageButton').textContent=lang==='id'?'ID / EN':'EN / ID';
+ document.querySelectorAll('.demo-form').forEach(f=>{const m=f.querySelector('.message');if(m)m.textContent='';});
+}
+document.getElementById('languageButton').addEventListener('click',()=>setLang(lang==='id'?'en':'id'));
+document.getElementById('menuButton').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+document.querySelectorAll('.demo-form').forEach(form=>form.addEventListener('submit',e=>{
+ e.preventDefault();const msg=form.querySelector('.message');msg.style.display='block';
+ msg.textContent=lang==='id'?'Formulir berhasil divalidasi sebagai demo, tetapi data belum dikirim atau disimpan. Backend perlu dihubungkan terlebih dahulu.':'The demo form passed validation, but no data was sent or stored. A backend must be connected first.';
+}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
